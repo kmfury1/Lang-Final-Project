@@ -1,0 +1,109 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.student-registration-system-grid{
+    background-color: #25344a;
+    max-width: 775px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.app-header {
+    background-color: #213a5b;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.app-header h3 {
+    font-size: 35px;
+    margin: 10px;
+}
+
+.app-header h2 {
+    margin: 8px;
+}
+
+.app-header h2:last-child {
+    font-size: 17px;
+    font-weight: normal;
+}
+
+.select {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #2d3d58;
+    border-radius: 8px;
+}
+
+.select label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.select h2 {
+    font-size: 18px;
+}
+
+#students,
+#courses {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: white;
+    color: #222;
+}
+
+button {
+    background-color: white;
+    color: #1e2d46;
+    padding: 16px 75px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #dae2eb;
+}
+
+.displaying-studentInfo {
+    padding: 10px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #313d4d;
+}
+
+.displaying-CourseInfo {
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid #57687f;
+    margin-top: 25px;
+    padding-top: 20px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+

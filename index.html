@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>University Registration System</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    
+    <header class="app-header">
+        <h3>🎓</h3>
+        <h2>University Registration System</h2>
+        <h2>Student Academic Information Portal</h2>
+    </header>
+
+    <main class="student-registration-system-grid">
+    <section class="select student-section">
+            <label for="students">Select Student</label>
+            <select id="students" name="students">
+                <option value="s001">Alice-s001</option>
+                <option value="s002">Bob-s002</option>
+                <option value="s003">Charlie-s003</option>
+                <option value="s004">Diana-s004</option>
+            </select>
+            <button id ="button_1" type="button">
+                Show Student Information
+            </button>
+    </section>
+    <section class="displaying-studentInfo">
+        <h2>Student info</h2>
+        <ul id="student-info-list"></ul>
+    </section>
+<section class="select Course-section">
+    <label for="courses">Course Eligibility</label>
+    <h2>Select Course</h2>
+    <select id="courses" name="courses">
+        <option value="CS101">CS101</option>
+         <option value="CS102">CS102</option>
+         <option value="CS201">CS201</option>
+         <option value="CS202">CS202</option>
+         <option value="CS301">CS301</option>
+         <option value="CS302">CS302</option>
+         <option value="CS303">CS303</option>
+         <option value="MATH101">MATH101</option>
+         <option value="MATH201">MATH201</option>
+         <option value="WEB101">WEB101</option>
+    </select>
+<button id="button_2" type="button"> 
+    Check Eligibility
+</button>
+</section>
+
+<p class="displaying-CourseInfo">
+    <p id="eligibility-result"></p>
+</p> 
+
+ 
+
+<footer>
+    <p>Kaiden Fury- Programming Languages and Paradigms-Final Project</p>
+     </footer>
+
+
+    </main>
+</body>
+</html>
